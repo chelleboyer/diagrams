@@ -61,6 +61,11 @@ flowchart TD
     style MarkSkipped fill:#FF9800,color:#fff
     style MarkLoaded fill:#4CAF50,color:#fff
     style SetArchived fill:#2196F3,color:#fff
+
+    %% ---- Readable defaults for plain process + decision nodes ----
+    classDef default fill:#ECEFF1,stroke:#37474F,stroke-width:1.5px,color:#212121,font-size:18px;
+    classDef decision fill:#FFB300,stroke:#FF6F00,stroke-width:2px,color:#212121,font-size:18px;
+    class FilesFound,Stable,DupCheck,ValidateName,ParseOK,CommitTxn,MoreFiles decision;
 ```
 
 ## File Status Transitions
@@ -77,4 +82,15 @@ stateDiagram-v2
     Skipped --> Archived : File moved to skipped archive
     Failed --> Archived : File moved to failed archive
     Archived --> Superseded : Newer file for same effective date loaded
+
+    classDef ok fill:#2E7D32,stroke:#1B5E20,color:#ffffff,font-size:18px;
+    classDef fail fill:#C62828,stroke:#8E0000,color:#ffffff,font-size:18px;
+    classDef warn fill:#EF6C00,stroke:#B53D00,color:#ffffff,font-size:18px;
+    classDef info fill:#1565C0,stroke:#0D47A1,color:#ffffff,font-size:18px;
+    classDef done fill:#546E7A,stroke:#37474F,color:#ffffff,font-size:18px;
+    class Loaded ok;
+    class Failed fail;
+    class Skipped warn;
+    class Archived info;
+    class Superseded done;
 ```

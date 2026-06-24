@@ -1,6 +1,7 @@
 # Database Entity Relationship Diagram
 
 ```mermaid
+%%{init: {"theme":"base","themeVariables":{"fontFamily":"Segoe UI, Helvetica, Arial, sans-serif","fontSize":"14px","primaryColor":"#E3F2FD","primaryTextColor":"#0D47A1","primaryBorderColor":"#1565C0","lineColor":"#37474F","textColor":"#212121","attributeBackgroundColorOdd":"#ECEFF1","attributeBackgroundColorEven":"#FFFFFF"}}}%%
 erDiagram
     pricebook_file ||--o{ pricebook_batch : "creates"
     pricebook_batch ||--o{ pricebook_item : "contains"

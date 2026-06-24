@@ -76,7 +76,30 @@ flowchart TB
 
     ImportFolder -->|"POS imports files"| POS
 
-    style Central fill:#e8f4f8,stroke:#2196F3
-    style Store fill:#f3e8f4,stroke:#9C27B0
-    style External fill:#f4f4e8,stroke:#FF9800
+    %% ---- Node color classes (high-contrast, white text on solid fills) ----
+    classDef external fill:#E65100,stroke:#BF360C,stroke-width:2px,color:#ffffff,font-size:18px;
+    classDef storage  fill:#455A64,stroke:#263238,stroke-width:2px,color:#ffffff,font-size:18px;
+    classDef process  fill:#2E7D32,stroke:#1B5E20,stroke-width:2px,color:#ffffff,font-size:18px;
+    classDef db       fill:#1565C0,stroke:#0D47A1,stroke-width:2px,color:#ffffff,font-size:18px;
+    classDef api      fill:#00838F,stroke:#006064,stroke-width:2px,color:#ffffff,font-size:18px;
+    classDef admin    fill:#6A1B9A,stroke:#4A148C,stroke-width:2px,color:#ffffff,font-size:18px;
+    classDef store    fill:#AD1457,stroke:#880E4F,stroke-width:2px,color:#ffffff,font-size:18px;
+
+    class PBGen,POS external;
+    class Drop,Archive,Config,ImportFolder storage;
+    class Scan,Validate,Load process;
+    class TFile,TBatch,TItem,TPromo,TStatus,TLog db;
+    class CheckEP,DownloadEP,StatusEP api;
+    class FileView,BatchView,StoreView,ErrorView admin;
+    class CheckUpdate,Download,GenNAXML,PlaceFiles,Report store;
+
+    %% ---- Subgraph container styling (darker borders, readable labels) ----
+    style Central fill:#E3F2FD,stroke:#1565C0,stroke-width:3px,color:#0D47A1
+    style Store fill:#FCE4EC,stroke:#AD1457,stroke-width:3px,color:#880E4F
+    style External fill:#FFF3E0,stroke:#E65100,stroke-width:3px,color:#BF360C
+    style LoaderService fill:#E8F5E9,stroke:#2E7D32,stroke-width:2px,color:#1B5E20
+    style DB fill:#E3F2FD,stroke:#1565C0,stroke-width:2px,color:#0D47A1
+    style API fill:#E0F2F1,stroke:#00838F,stroke-width:2px,color:#006064
+    style AdminUI fill:#F3E5F5,stroke:#6A1B9A,stroke-width:2px,color:#4A148C
+    style StoreApp fill:#FCE4EC,stroke:#AD1457,stroke-width:2px,color:#880E4F
 ```

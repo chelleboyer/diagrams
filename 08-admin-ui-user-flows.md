@@ -24,6 +24,10 @@ flowchart TD
     style Start fill:#2196F3,color:#fff
     style Published fill:#4CAF50,color:#fff
     style Rejected fill:#f44336,color:#fff
+
+    classDef default fill:#ECEFF1,stroke:#37474F,stroke-width:1.5px,color:#212121,font-size:18px;
+    classDef decision fill:#FFB300,stroke:#FF6F00,stroke-width:2px,color:#212121,font-size:18px;
+    class Approve decision;
 ```
 
 ## Flow 2: Admin Investigates a Failed Store
@@ -48,6 +52,10 @@ flowchart TD
 
     style Start fill:#2196F3,color:#fff
     style ReadError fill:#f44336,color:#fff
+
+    classDef default fill:#ECEFF1,stroke:#37474F,stroke-width:1.5px,color:#212121,font-size:18px;
+    classDef decision fill:#FFB300,stroke:#FF6F00,stroke-width:2px,color:#212121,font-size:18px;
+    class Decision decision;
 ```
 
 ## Flow 3: Admin Investigates a Failed File Load
@@ -70,6 +78,10 @@ flowchart TD
 
     style Start fill:#2196F3,color:#fff
     style ReadError fill:#f44336,color:#fff
+
+    classDef default fill:#ECEFF1,stroke:#37474F,stroke-width:1.5px,color:#212121,font-size:18px;
+    classDef decision fill:#FFB300,stroke:#FF6F00,stroke-width:2px,color:#212121,font-size:18px;
+    class Decision decision;
 ```
 
 ## Flow 4: Admin Monitors Daily Rollout
@@ -94,4 +106,8 @@ flowchart TD
 
     style Start fill:#2196F3,color:#fff
     style Done fill:#4CAF50,color:#fff
+
+    classDef default fill:#ECEFF1,stroke:#37474F,stroke-width:1.5px,color:#212121,font-size:18px;
+    classDef decision fill:#FFB300,stroke:#FF6F00,stroke-width:2px,color:#212121,font-size:18px;
+    class AllGood decision;
 ```

@@ -29,6 +29,11 @@ flowchart TD
     style SetRejected fill:#f44336,color:#fff
     style Available fill:#4CAF50,color:#fff
     style NotAvailable fill:#f44336,color:#fff
+
+    %% ---- Readable defaults for plain process + decision nodes ----
+    classDef default fill:#ECEFF1,stroke:#37474F,stroke-width:1.5px,color:#212121,font-size:18px;
+    classDef decision fill:#FFB300,stroke:#FF6F00,stroke-width:2px,color:#212121,font-size:18px;
+    class Decision,PublishDecision,CheckSupersede decision;
 ```
 
 ## Batch Status Transitions
@@ -43,4 +48,13 @@ stateDiagram-v2
     Published --> Superseded : Newer batch published for same effective date
     Rejected --> [*] : Terminal state (not downloadable)
     Superseded --> [*] : Terminal state (replaced by newer batch)
+
+    classDef ok fill:#2E7D32,stroke:#1B5E20,color:#ffffff,font-size:18px;
+    classDef fail fill:#C62828,stroke:#8E0000,color:#ffffff,font-size:18px;
+    classDef info fill:#1565C0,stroke:#0D47A1,color:#ffffff,font-size:18px;
+    classDef done fill:#546E7A,stroke:#37474F,color:#ffffff,font-size:18px;
+    class Approved ok;
+    class Published info;
+    class Rejected fail;
+    class Superseded done;
 ```

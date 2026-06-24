@@ -3,6 +3,7 @@
 ## Store Checks for Update and Downloads
 
 ```mermaid
+%%{init: {"theme":"base","themeVariables":{"fontFamily":"Segoe UI, Helvetica, Arial, sans-serif","fontSize":"14px","actorBkg":"#1565C0","actorBorder":"#0D47A1","actorTextColor":"#ffffff","actorLineColor":"#37474F","signalColor":"#212121","signalTextColor":"#212121","noteBkgColor":"#FFF3E0","noteTextColor":"#BF360C","noteBorderColor":"#E65100","sequenceNumberColor":"#ffffff","activationBkgColor":"#BBDEFB","activationBorderColor":"#1565C0"}}}%%
 sequenceDiagram
     participant Store as Store-Side App
     participant API as Store Update API
@@ -39,6 +40,7 @@ sequenceDiagram
 ## Store Encounters Error
 
 ```mermaid
+%%{init: {"theme":"base","themeVariables":{"fontFamily":"Segoe UI, Helvetica, Arial, sans-serif","fontSize":"14px","actorBkg":"#1565C0","actorBorder":"#0D47A1","actorTextColor":"#ffffff","actorLineColor":"#37474F","signalColor":"#212121","signalTextColor":"#212121","noteBkgColor":"#FFF3E0","noteTextColor":"#BF360C","noteBorderColor":"#E65100","sequenceNumberColor":"#ffffff","activationBkgColor":"#BBDEFB","activationBorderColor":"#1565C0"}}}%%
 sequenceDiagram
     participant Store as Store-Side App
     participant API as Store Update API
@@ -65,6 +67,7 @@ sequenceDiagram
 ## Admin Publishes a Batch
 
 ```mermaid
+%%{init: {"theme":"base","themeVariables":{"fontFamily":"Segoe UI, Helvetica, Arial, sans-serif","fontSize":"14px","actorBkg":"#1565C0","actorBorder":"#0D47A1","actorTextColor":"#ffffff","actorLineColor":"#37474F","signalColor":"#212121","signalTextColor":"#212121","noteBkgColor":"#FFF3E0","noteTextColor":"#BF360C","noteBorderColor":"#E65100","sequenceNumberColor":"#ffffff","activationBkgColor":"#BBDEFB","activationBorderColor":"#1565C0"}}}%%
 sequenceDiagram
     participant Admin as Admin User
     participant UI as Admin Interface

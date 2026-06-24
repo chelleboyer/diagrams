@@ -28,6 +28,13 @@ flowchart TD
     style Batches fill:#FF9800,color:#fff
     style Stores fill:#9C27B0,color:#fff
     style Errors fill:#f44336,color:#fff
+
+    %% ---- Readable defaults for entry + detail nodes ----
+    classDef default fill:#ECEFF1,stroke:#37474F,stroke-width:1.5px,color:#212121,font-size:18px;
+    classDef entry fill:#455A64,stroke:#263238,stroke-width:2px,color:#ffffff,font-size:18px;
+    classDef detail fill:#00838F,stroke:#006064,stroke-width:2px,color:#ffffff,font-size:18px;
+    class Login entry;
+    class FileDetail,BatchDetail,StoreDetail,StoreEventLog detail;
 ```
 
 ## Navigation Bar (All Pages)
